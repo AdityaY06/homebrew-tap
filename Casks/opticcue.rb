@@ -8,4 +8,10 @@ cask "opticcue" do
   homepage "https://github.com/AdityaY06/OpticCue"
 
   app "OpticCue.app"
+
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/OpticCue.app"],
+                   must_succeed: false
+  end
 end
