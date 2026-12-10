@@ -1,6 +1,6 @@
 cask "opticcue" do
-  version "2.0.1"
-  sha256 "ed74f50edba4ab16a683700a65cf43f305c003b054c1afb87d41879949c7f73d"
+  version "2.1.0"
+  sha256 "57b358a6aebe8526b1e7a9a5854b04f860179d677663bcf3e81c68411d2e41cd"
 
   url "https://github.com/AdityaY06/OpticCue-Releases/releases/download/v#{version}/OpticCue-#{version}.dmg"
   name "OpticCue"
