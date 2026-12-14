@@ -1,10 +1,10 @@
 cask "opticcue" do
-  version "2.1.0"
-  sha256 "57b358a6aebe8526b1e7a9a5854b04f860179d677663bcf3e81c68411d2e41cd"
+  version "2.2.0"
+  sha256 "f9bcadaba603a104aa5375fdfa5aa7f8641220379a2a365cc9e58d356274a448"
 
   url "https://github.com/AdityaY06/OpticCue-Releases/releases/download/v#{version}/OpticCue-#{version}.dmg"
   name "OpticCue"
-  desc "Native macOS vision-overlay and automation assistant by SinOfGreed"
+  desc "Native macOS vision-overlay and automation assistant with free AI and on-device Gemma"
   homepage "https://adityay06.github.io/OpticCue-Releases/"
 
   app "OpticCue.app"
